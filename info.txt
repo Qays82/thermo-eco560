@@ -1,0 +1,62 @@
+[version]: Program Author- Qays AlHalboos Email- Qays.AlHalboos@ifm.com Version- 1.0 Release Date- October 10, 2025
+This program was developed by Qays AlHalboos to fulfill specific functional requirements with a focus on reliability and performance.
+Version 1.0 represents the initial release and was completed on October 10, 2025. All core features have been thoroughly tested to ensure stability and usability.
+
+[-11]: Falscher COM-Port, Treiber nicht installiert, Kabel defekt oder nicht korrekt verbunden.:
+
+
+[-1073807339]: eco560 nicht erreichbar- losung- wähle den richtigen port.:
+
+
+[0]: Überhitzung.:
+
+
+[1]: Luftregelkreis offen.:
+
+
+[2]: Sollwert außerhalb des gültigen Bereichs.:
+
+
+[3]: Niedriger Durchfluss.:
+
+
+[4]: Niedriger Eingangsluftdruck.:
+
+
+[5]: Kein Purge-Durchfluss.:
+
+
+[6]: Purge-Temperatursensor offen.:
+
+
+[7]: Interner Fehler.:
+
+
+[8]: DUT Open Loop (Regelkreis unterbrochen).:
+
+
+[9]: Hardwarefehler des Durchflusssensors.:
+
+
+[10]: Fehler bei der Heizfunktion des Purge.:
+
+
+[11]: high flow limit .:
+
+
+[12]: Kein DUT-Sensor ausgewählt.:
+
+
+[13]: Unzulässige Softwareversion.:
+
+
+[14]: Kein DUT-Sensor ausgewählt.:
+
+
+
+
+
+
+
+
+
